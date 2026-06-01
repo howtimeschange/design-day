@@ -1,0 +1,4 @@
+interface:
+  display_name: "Apparel Design Day"
+  short_description: "Coordinate apparel design workflows"
+  default_prompt: "Use $apparel-design-day to coordinate an apparel design workflow from research to sales handoff."
